@@ -20,7 +20,7 @@ The script enhances the existing player controls with accessible, keyboard-frien
 
 1. Install a userscript manager such as [Tampermonkey](https://www.tampermonkey.net/).
 2. Create a new userscript.
-3. Copy the contents of [`hhv-player-volume.user.js`](./hhv-player-volume.user.js) into the editor.
+3. Copy the contents of [`script.js`](./script.js) into the editor.
 4. Save the script.
 5. Visit [HHV.de](https://www.hhv.de/) and start playing music.
 
