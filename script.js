@@ -1,5 +1,6 @@
 // ==UserScript==
 // @name         hhv.de player volume
+// @author       neu-j  
 // @namespace    https://github.com/neu-j/hhv-de-player-volume-slider
 // @version      1.4.5
 // @description  Add an accessible volume slider and mute button to the HHV player.
